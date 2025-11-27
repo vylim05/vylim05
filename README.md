@@ -1,9 +1,11 @@
 <h1 align="center">Hi, I'm Vivien Lim</h1>
-<h3 align="center">A passionate frontend developer from Maryland</h3>
+<h3 align="center">A passionate AI programmer!</h3>
 
-- 👨‍💻 All of my projects are available at [https://vylim05.github.io/](https://vylim05.github.io/)
+-   I am currently interested in roles with AI programming, frontend development, and full-stack development positions!
 
-- 📫 How to reach me **vylim05@gmail.com**
+-   All of my projects are available at [https://vylim05.github.io/](https://vylim05.github.io/)
+
+-  How to reach me **vylim05@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
